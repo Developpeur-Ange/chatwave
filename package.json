@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-clone",
+  "version": "1.0.0",
+  "description": "Application de chat en temps réel inspirée de WhatsApp - Node.js + Socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "socket.io": "^4.8.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
